@@ -33,7 +33,7 @@ from matplotlib.patches import (
 VEL_CHANNEL = '/sensor/simulated/velocity'
 INSD_CHANNEL = '/sensor/ins-d/pva'
 NOISE_STD = 0.05
-random.seed(42)
+np.random.seed(42)
 
 DIRECTIONTOKNOWNFEATURE_CHANNEL = '/sensor/simulated/directiontoknownfeature'
 directiontoknownfeature_noise = 0.01
